@@ -2,15 +2,17 @@ name: Publish Korean book
 on:
   push:
     branches: [korean]
+  pull_request:
+    branches: [korean]
   workflow_dispatch:
 permissions:
   contents: read
 concurrency:
-  group: pages-production
+  group: pages-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   publish:
-    if: github.ref == 'refs/heads/korean'
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/korean'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -27,7 +29,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install book dependencies
-        run: python -m pip install jupyter-book==1.0.4.post1 sphinx-sitemap==2.9.1 sphinxext-opengraph==0.13.0 linkify-it-py==2.2.0
+        run: python -m pip install jupyter-book==1.0.4.post1 sphinxext-opengraph==0.13.0 linkify-it-py==2.2.0
       - name: Build and verify HTML
         working-directory: book/jb
         run: |
@@ -37,7 +39,8 @@ jobs:
           done
           test -s _build/html/_static/typography.css
           grep -q 'think-python-ko.joonion.com' _build/html/sitemap.xml
-      - uses: cloudflare/wrangler-action@v4
+      - if: github.event_name != 'pull_request' && github.ref == 'refs/heads/korean'
+        uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
