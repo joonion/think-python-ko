@@ -43,7 +43,8 @@ def process_notebook(path):
     # the link-preview text, which would otherwise be the ordering paragraph
     desc = DESCRIPTIONS.get(path.removesuffix('.ipynb'))
     if desc:
-        ntbk.metadata['myst'] = {'html_meta': {'description': desc}}
+        myst = ntbk.metadata.setdefault('myst', {})
+        myst.setdefault('html_meta', {})['description'] = desc
         ntbk.metadata['og:description'] = desc
 
     nbf.write(ntbk, path)

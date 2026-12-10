@@ -1,15 +1,8 @@
-# pip install jupyter-book ghp-import
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
 
-# Build the Jupyter book version
-
-# copy the notebooks
-cp ../../think-python-3e-ko/soln/chap[01][0-9]*.ipynb .
-
-# add tags to hide the solutions
+cp ../../think-python-3e-ko/soln/chap{00..19}.ipynb .
 python prep_notebooks.py
-
-# build the HTML version
-jb build .
-
-# push it to GitHub
-# ghp-import -n -p -f _build/html
+jb build --all .
+python finish_publication.py
