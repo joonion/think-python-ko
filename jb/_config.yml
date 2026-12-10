@@ -67,6 +67,8 @@ sphinx:
     ogp_enable_meta_description: false
     # End-of-chapter support note (_templates/support-ask.html, _static/support-ask.css).
     templates_path: [_templates]
+    html_sidebars:
+      "**": [icon-links.html, sbt-sidebar-nav.html]
     html_theme_options:
       article_footer_items: [support-ask.html]
       # Above "Contents": EthicalAds (_templates/ethicalads.html) or a book sponsor

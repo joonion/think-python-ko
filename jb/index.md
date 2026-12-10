@@ -1,124 +1,120 @@
 ---
 myst:
   html_meta:
-    description: "Think Python, 3rd edition, free online: an introduction to Python for beginners, as Jupyter notebooks you can run on Colab with nothing to install."
-og:description: "Think Python, 3rd edition, free online: an introduction to Python for beginners, as Jupyter notebooks you can run on Colab with nothing to install."
+    description: "『Think Python』 3판은 온라인에서 무료로 읽을 수 있는 Python 입문서다. 별도 설치 없이 Colab에서 Jupyter 노트북을 실행하며 배울 수 있다."
+og:description: "『Think Python』 3판은 온라인에서 무료로 읽을 수 있는 Python 입문서다. 별도 설치 없이 Colab에서 Jupyter 노트북을 실행하며 배울 수 있다."
 ---
 
-# Think Python, 3rd edition
+# Think Python 3판
 
-*Think Python* is an introduction to Python for people who have never programmed before -- or for people who have tried and had a hard time.
-You can order print and ebook versions of the third edition from
-[Bookshop.org](https://bookshop.org/a/98697/9781098155438) and
-[Amazon](https://www.amazon.com/_/dp/1098155432?smid=ATVPDKIKX0DER&_encoding=UTF8&tag=greenteapre01-20&linkCode=ur2&linkId=e2a529f94920295d27ec8a06e757dc7c&camp=1789&creative=9325).
+『Think Python』은 프로그래밍을 처음 접하거나, 프로그래밍을 배워 보았지만 어려움을 겪은 사람을 위한 Python 입문서다.
+원서 3판은 [Bookshop.org](https://bookshop.org/a/98697/9781098155438)와 [Amazon](https://www.amazon.com/_/dp/1098155432?smid=ATVPDKIKX0DER&_encoding=UTF8&tag=greenteapre01-20&linkCode=ur2&linkId=e2a529f94920295d27ec8a06e757dc7c&camp=1789&creative=9325)에서 종이책과 전자책으로 구입할 수 있다.
 
 <img width="250" src="https://raw.githubusercontent.com/AllenDowney/ThinkPython/v3/think_python_3e.jpg" style="float: right; margin-left: 10px;">
 
- [Here is the landing page for the book at Green Tea Press](https://greenteapress.com/wp/think-python-3rd-edition/).
+[Green Tea Press의 책 소개 페이지](https://greenteapress.com/wp/think-python-3rd-edition/)에서도 이 책을 살펴볼 수 있다.
 
-For the third edition, the biggest changes are:
+3판에서 크게 달라진 점은 다음과 같다.
 
-* The book is now entirely in Jupyter notebooks, so you can read the text, run the code, and work on the exercises -- all in one place. Using the links below, you can run the notebooks on Colab, so you don't have to install anything to get started.
+* 책 전체를 Jupyter 노트북으로 구성했다. 한곳에서 본문을 읽고 코드를 실행하고 연습문제를 풀 수 있다. 아래 링크를 따라가면 Colab에서 노트북을 바로 실행할 수 있어 따로 설치할 것이 없다.
 
-* The text is substantially revised and a few chapters have been reordered. There are more exercises now, and I think a lot of them are better.
+* 본문을 대폭 고쳐 쓰고 몇몇 장의 순서를 바꾸었다. 연습문제도 늘렸다. 그중 상당수는 이전보다 나아졌다고 생각한다.
 
-* At the end of every chapter, there are suggestions for using tools like ChatGPT and Colab AI to learn more and to get help with the exercises.
+* 각 장 끝에는 ChatGPT나 Colab AI 같은 도구를 활용해 더 깊이 공부하고 연습문제를 풀 때 도움을 받는 방법을 소개한다.
 
+## 장별 노트북
 
+**1장 사고방식으로서의 프로그래밍**
 
-## The notebooks
-
-**Chapter 1: Programming as a way of thinking**
-
-* [Click here to run Chapter 1 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap01.ipynb)
+* [Colab에서 1장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap01.ipynb)
 
 
-**Chapter 2: Variables and Statements**
+**2장 변수와 문장**
 
-* [Click here to run Chapter 2 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap02.ipynb)
-
-
-**Chapter 3: Functions**
-
-* [Click here to run Chapter 3 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap03.ipynb)
+* [Colab에서 2장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap02.ipynb)
 
 
-**Chapter 4: Functions and Interfaces**
+**3장 함수**
 
-* [Click here to run Chapter 4 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap04.ipynb)
-
-
-**Chapter 5: Conditionals and Recursion**
-
-* [Click here to run Chapter 5 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap05.ipynb)
-
-**Chapter 6: Return Values**
-
-* [Click here to run Chapter 6 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap06.ipynb)
-
-**Chapter 7: Iteration and Search**
-
-* [Click here to run Chapter 7 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap07.ipynb)
-
-**Chapter 8: Strings and Regular Expressions**
-
-* [Click here to run Chapter 8 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap08.ipynb)
-
-**Chapter 9: Lists**
-
-* [Click here to run Chapter 9 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap09.ipynb)
-
-**Chapter 10: Dictionaries**
-
-* [Click here to run Chapter 10 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap10.ipynb)
-
-**Chapter 11: Tuples**
-
-* [Click here to run Chapter 11 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap11.ipynb)
-
-**Chapter 12: Text Analysis and Generation**
-
-* [Click here to run Chapter 12 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap12.ipynb)
-
-**Chapter 13: Files and Databases**
-
-* [Click here to run Chapter 13 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap13.ipynb)
-
-**Chapter 14: Classes and Functions**
-
-* [Click here to run Chapter 14 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap14.ipynb)
-
-**Chapter 15: Classes and Methods**
-
-* [Click here to run Chapter 15 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap15.ipynb)
-
-**Chapter 16: Classes and Objects**
-
-* [Click here to run Chapter 16 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap16.ipynb)
-
-**Chapter 17: Inheritance**
-
-* [Click here to run Chapter 17 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap17.ipynb)
-
-**Chapter 18: Python Extras**
-
-* [Click here to run Chapter 18 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap18.ipynb)
-
-**Chapter 19: Final Thoughts**
-
-* [Click here to run Chapter 19 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap19.ipynb)
+* [Colab에서 3장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap03.ipynb)
 
 
-## Resources for teachers
+**4장 함수와 인터페이스**
 
-If you are teaching with this book, here are some resources you might find useful.
+* [Colab에서 4장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap04.ipynb)
 
-* You can download notebooks with solutions from [this GitHub repository](https://github.com/AllenDowney/ThinkPythonSolutions/tree/v3/soln).
 
-* Quizzes for each chapter, and a summative quiz for the whole book, are available on request.
+**5장 조건문과 재귀**
 
-* *Teaching and Learning with Jupyter* is an online book with suggestions for using Jupyter effectively in the classroom. You can [read the book here](https://jupyter4edu.github.io/jupyter-edu-book).
+* [Colab에서 5장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap05.ipynb)
 
-* One of the best ways to use notebooks in the classroom is live coding, where an instructor writes code and students follow along in their own notebooks. To learn about live coding -- and a lot of other great advice about teaching programming -- I recommend the teacher training provided by The Carpentries, [which you can read here](https://carpentries.github.io/instructor-training).
+**6장 반환값**
 
-* For each chapter, I've created a "blank" notebook with the original text, but most of the code removed. These notebooks are useful for doing follow-along exercises where learners fill in the blanks. [Links to the blank notebooks are here](https://allendowney.github.io/ThinkPython/blank.html).
+* [Colab에서 6장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap06.ipynb)
+
+**7장 반복과 탐색**
+
+* [Colab에서 7장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap07.ipynb)
+
+**8장 문자열과 정규 표현식**
+
+* [Colab에서 8장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap08.ipynb)
+
+**9장 리스트**
+
+* [Colab에서 9장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap09.ipynb)
+
+**10장 딕셔너리**
+
+* [Colab에서 10장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap10.ipynb)
+
+**11장 튜플**
+
+* [Colab에서 11장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap11.ipynb)
+
+**12장 텍스트 분석과 생성**
+
+* [Colab에서 12장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap12.ipynb)
+
+**13장 파일과 데이터베이스**
+
+* [Colab에서 13장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap13.ipynb)
+
+**14장 클래스와 함수**
+
+* [Colab에서 14장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap14.ipynb)
+
+**15장 클래스와 메서드**
+
+* [Colab에서 15장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap15.ipynb)
+
+**16장 클래스와 객체**
+
+* [Colab에서 16장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap16.ipynb)
+
+**17장 상속**
+
+* [Colab에서 17장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap17.ipynb)
+
+**18장 Python의 추가 기능**
+
+* [Colab에서 18장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap18.ipynb)
+
+**19장 맺음말**
+
+* [Colab에서 19장 영문 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/chap19.ipynb)
+
+
+## 교사를 위한 자료
+
+이 책으로 수업한다면 다음 자료가 도움이 될 수 있다.
+
+* [원서의 GitHub 저장소](https://github.com/AllenDowney/ThinkPythonSolutions/tree/v3/soln)에서 연습문제 해설이 담긴 노트북을 내려받을 수 있다.
+
+* 장별 퀴즈와 책 전체를 다루는 종합 퀴즈는 요청하면 받을 수 있다.
+
+* 온라인 책 [*Teaching and Learning with Jupyter*](https://jupyter4edu.github.io/jupyter-edu-book)는 수업에서 Jupyter를 효과적으로 활용하는 방법을 소개한다.
+
+* 수업에서 노트북을 활용하는 좋은 방법 중 하나는 라이브 코딩이다. 강사가 코드를 작성하면 학생들은 각자의 노트북에서 따라 한다. 라이브 코딩을 배우고 프로그래밍 교육에 관한 조언을 더 얻고 싶다면 [The Carpentries의 강사 교육 과정](https://carpentries.github.io/instructor-training)을 권한다.
+
+* 각 장의 본문을 그대로 두고 코드만 대부분 비워 둔 노트북도 만들었다. 학생들이 강사를 따라 빈칸에 직접 코드를 채우는 실습에 활용할 수 있다. [원서의 장별 빈 노트북 목록](https://allendowney.github.io/ThinkPython/blank.html)에서 원하는 장을 골라 보자.
