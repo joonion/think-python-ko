@@ -1,0 +1,112 @@
+@font-face {
+  font-family: "Pretendard Variable";
+  src: url("fonts/pretendard/PretendardVariable.woff2") format("woff2");
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: JuliaMono;
+  src: url("fonts/juliamono/JuliaMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: JuliaMono;
+  src: url("fonts/juliamono/JuliaMono-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Body copy uses Serif only for Latin letters and their combining marks. */
+@font-face {
+  font-family: "Source Serif 4 Latin";
+  src: url("fonts/source-serif/WOFF2/TTF/SourceSerif4-Regular.ttf.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0041-005A, U+0061-007A, U+00AA, U+00BA, U+00C0-00D6,
+    U+00D8-00F6, U+00F8-024F, U+0300-036F, U+1E00-1EFF, U+FB00-FB06;
+}
+
+@font-face {
+  font-family: "Source Serif 4 Latin";
+  src: url("fonts/source-serif/WOFF2/TTF/SourceSerif4-It.ttf.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0041-005A, U+0061-007A, U+00AA, U+00BA, U+00C0-00D6,
+    U+00D8-00F6, U+00F8-024F, U+0300-036F, U+1E00-1EFF, U+FB00-FB06;
+}
+
+@font-face {
+  font-family: "Source Serif 4 Latin";
+  src: url("fonts/source-serif/WOFF2/TTF/SourceSerif4-Bold.ttf.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0041-005A, U+0061-007A, U+00AA, U+00BA, U+00C0-00D6,
+    U+00D8-00F6, U+00F8-024F, U+0300-036F, U+1E00-1EFF, U+FB00-FB06;
+}
+
+:root {
+  --book-sans: "Pretendard Variable", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --book-code: JuliaMono, "Pretendard Variable", ui-monospace, monospace;
+  --book-prose: "Source Serif 4 Latin", var(--book-sans);
+}
+
+body {
+  --pst-font-family-base: var(--book-sans);
+  --pst-font-family-heading: var(--book-sans);
+  --pst-font-family-monospace: var(--book-code);
+  --book-text-size: 1.125rem;
+  --book-code-size: 1rem;
+  font-family: var(--book-sans);
+}
+
+article.bd-article {
+  box-sizing: border-box;
+  max-width: 44rem;
+  margin-inline: auto;
+  font-size: var(--book-text-size);
+  line-height: 1.75;
+}
+
+.bd-article :is(p, li, dt, dd) {
+  font-family: var(--book-prose);
+}
+
+.bd-article, nav {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.bd-article :is(code, pre) {
+  font-family: var(--book-code);
+  font-size: var(--book-code-size);
+}
+
+.bd-article :is(td, th) code {
+  font-size: calc(var(--book-code-size) * 0.875);
+}
+
+html[data-theme] .bd-article .highlight pre {
+  font-family: var(--book-code);
+  font-size: var(--book-code-size);
+  line-height: 1.55;
+  white-space: pre;
+  word-break: normal;
+  overflow-wrap: normal;
+  overflow-x: auto;
+}
+
+@media screen and (max-width: 700px) {
+  body {
+    --book-text-size: 1.0625rem;
+    --book-code-size: 0.9375rem;
+  }
+}

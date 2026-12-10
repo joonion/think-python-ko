@@ -10,9 +10,11 @@ execute:
   execute_notebooks: 'off'
 
 repository:
-  url: https://github.com/AllenDowney/ThinkPython/tree/v3
+  url: https://github.com/joonion/think-python-ko
+  branch: korean
+  path_to_book: jb
 html:
-  baseurl: https://allendowney.github.io/ThinkPython/
+  baseurl: https://think-python-ko.joonion.com/
   use_repository_button: true
 
   extra_footer: |
@@ -57,16 +59,18 @@ sphinx:
     - sphinx_sitemap
     - sphinxext.opengraph
   config:
-    html_baseurl: https://allendowney.github.io/ThinkPython/
+    html_baseurl: https://think-python-ko.joonion.com/
     sitemap_url_scheme: "{link}"
     sitemap_excludes: [genindex.html, search.html]
-    ogp_site_url: https://allendowney.github.io/ThinkPython/
+    ogp_site_url: https://think-python-ko.joonion.com/
     ogp_site_name: Think Python, 3rd edition
     ogp_image: https://raw.githubusercontent.com/AllenDowney/ThinkPython/v3/think_python_3e.jpg
     ogp_image_alt: Cover of Think Python, 3rd edition, by Allen B. Downey
     ogp_enable_meta_description: false
     # End-of-chapter support note (_templates/support-ask.html, _static/support-ask.css).
     templates_path: [_templates]
+    html_sidebars:
+      "**": [icon-links.html, sbt-sidebar-nav.html]
     html_theme_options:
       article_footer_items: [support-ask.html]
       # Above "Contents": EthicalAds (_templates/ethicalads.html) or a book sponsor

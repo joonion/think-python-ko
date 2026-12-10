@@ -1,0 +1,44 @@
+name: Publish Korean book
+on:
+  push:
+    branches: [korean]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages-production
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/korean'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: book
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          repository: joonion/think-python-3e-ko
+          ref: 96b4d9703133587a1151bdc2d0618b3a57d82e88
+          path: think-python-3e-ko
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install book dependencies
+        run: python -m pip install jupyter-book==1.0.4.post1 sphinx-sitemap==2.9.1 sphinxext-opengraph==0.13.0 linkify-it-py==2.2.0
+      - name: Build and verify HTML
+        working-directory: book/jb
+        run: |
+          bash -e build.sh
+          for page in index blank quizzes chap{00..19}; do
+            test -s "_build/html/$page.html"
+          done
+          test -s _build/html/_static/typography.css
+          grep -q 'think-python-ko.joonion.com' _build/html/sitemap.xml
+      - uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy book/jb/_build/html --project-name=think-python-ko --branch=korean --commit-hash=${{ github.sha }}

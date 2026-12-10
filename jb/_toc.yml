@@ -1,10 +1,10 @@
 format: jb-book
 root: index
 parts:
-- caption: Front Matter
+- caption: 머리말
   chapters:
   - file: chap00
-- caption: Chapters
+- caption: 본문
   numbered: True
   chapters:
     - file: chap01
@@ -26,7 +26,7 @@ parts:
     - file: chap17
     - file: chap18
     - file: chap19
-- caption: End Matter
+- caption: 부록
   chapters:
   - file: blank
   - file: quizzes

@@ -1,84 +1,64 @@
-# Page descriptions for search results and link previews (GreenTeaPress plans/seo.md).
-# prep_notebooks.py writes each one into its notebook's metadata as
-# myst.html_meta.description and og:description. index.md and blank.md carry
-# theirs in front matter. About 120-155 characters, in the words a reader would search for.
+# 검색 결과와 링크 미리보기에 쓰는 장별 설명(GreenTeaPress plans/seo.md).
+# prep_notebooks.py가 각 설명을 노트북의 myst.html_meta.description과 og:description에 기록한다.
+# index.md, blank.md, quizzes.md는 파일 맨 앞의 메타데이터에 각 페이지 설명을 둔다.
+# 독자가 검색할 만한 표현을 사용해 약 120~155자로 작성한다.
 
 chap00: >-
-  Preface to Think Python, 3rd edition: who the book is for, its goals, what's new,
-  how to run the notebooks, and resources for teachers.
+  『Think Python』 3판의 머리말. 이 책을 읽을 독자와 학습 목표, 3판에서 달라진 점, 노트북 실행 방법, 교사를 위한 자료를 소개한다.
 
 chap01: >-
-  Start programming in Python: arithmetic operators, expressions, strings, and values
-  and types, and how programming is a new way of thinking.
+  산술 연산자와 표현식으로 Python 프로그래밍을 시작한다. 문자열을 비롯한 값과 타입을 살펴보고 프로그래밍이 어떤 사고방식인지 알아본다.
 
 chap02: >-
-  Python variables and statements: assignment, state diagrams, variable names, the
-  import statement, the print function, arguments, and comments.
+  변수에 값을 대입하고 상태 다이어그램으로 그 관계를 나타낸다. 변수 이름, import 문, print 함수, 인수와 주석을 다룬다.
 
 chap03: >-
-  How to define and call your own Python functions, with parameters, for loops, local
-  variables, stack diagrams, and reading tracebacks.
+  Python 함수를 직접 정의하고 호출한다. 매개변수, for 문, 지역 변수를 살펴보고 스택 다이어그램과 트레이스백을 읽는 법을 익힌다.
 
 chap04: >-
-  Design Python functions that work together by drawing polygons and circles with
-  jupyturtle: encapsulation, generalization, refactoring, and docstrings.
+  jupyturtle로 다각형과 원을 그리면서 여러 함수가 함께 동작하도록 설계한다. 캡슐화, 일반화, 리팩터링, 독스트링을 익힌다.
 
 chap05: >-
-  Python if statements and recursion: integer division, modulus, boolean expressions,
-  logical operators, chained and nested conditionals, and input.
+  정수 나눗셈과 나머지, 불리언 표현식과 논리 연산자를 익힌다. if 문으로 연쇄 조건문과 중첩 조건문을 작성하고 재귀와 키보드 입력을 다룬다.
 
 chap06: >-
-  Python functions that return values: incremental development, boolean functions,
-  recursion with return values, the leap of faith, and Fibonacci.
+  값을 반환하는 함수를 점진적으로 개발한다. 불리언 함수와 재귀 함수를 작성하고, 피보나치 수를 예로 들어 재귀 호출의 결과를 믿고 진행하는 법을 익힌다.
 
 chap07: >-
-  Python for loops and search: loop through strings and a word list, count and update
-  variables, use the in operator, linear search, and doctest.
+  for 문으로 문자열과 단어 리스트를 순회하면서 개수를 세고 변수를 갱신한다. in 연산자, 선형 탐색, doctest를 사용해 본다.
 
 chap08: >-
-  Python strings and regular expressions: indexing, slices, string methods, comparison,
-  writing files, find and replace, and a Wordle exercise.
+  인덱스와 슬라이스로 문자열을 다루고 문자열 메서드와 비교 연산을 익힌다. 파일 쓰기, 정규 표현식으로 문자열 찾기와 바꾸기를 연습하고 워들 문제를 풀어 본다.
 
 chap09: >-
-  Python lists: slices, operations, methods, sorting, objects and values, aliasing, and
-  list arguments, with exercises on palindromes and anagrams.
+  리스트의 슬라이스, 연산, 메서드와 정렬을 익힌다. 객체와 값, 별칭, 리스트를 함수의 인수로 전달하는 방법을 살펴보고 회문과 애너그램 문제를 푼다.
 
 chap10: >-
-  Python dictionaries: create them, loop through them, count word frequencies, accumulate
-  lists, and use memos to make algorithms faster.
+  딕셔너리를 만들고 순회하면서 단어 빈도를 세고 결과를 리스트에 모은다. 앞서 계산한 값을 메모에 저장해 알고리즘을 더 빠르게 만든다.
 
 chap11: >-
-  Python tuples: tuple assignment, returning multiple values, argument packing and
-  unpacking, zip, sorting, and inverting a dictionary.
+  튜플 대입과 여러 값 반환, 인수 패킹과 언패킹을 익힌다. zip으로 원소를 짝짓고 튜플을 정렬하거나 딕셔너리의 대응을 뒤집는다.
 
 chap12: >-
-  Text analysis and generation in Python: count word frequencies, find bigrams, and build
-  a Markov text generator, a simple relative of large language models.
+  단어 빈도를 세고 바이그램을 찾으며 텍스트를 분석한다. 대규모 언어 모델과 아이디어를 공유하는 간단한 마르코프 텍스트 생성기를 만든다.
 
 chap13: >-
-  Python files and databases: file names and paths, f-strings, YAML, shelve, walking
-  directories, and finding duplicate files in a photo collection.
+  파일 이름과 경로, f 문자열, YAML, shelve를 다룬다. 디렉터리를 순회하며 사진 모음에서 중복 파일을 찾는다.
 
 chap14: >-
-  Start object-oriented programming in Python: programmer-defined classes, attributes,
-  copying objects, pure functions, and prototype-and-patch development.
+  클래스와 속성을 직접 정의하며 객체 지향 프로그래밍을 시작한다. 객체 복사와 순수 함수를 익히고 프로토타입을 만들고 고치는 개발 방식을 살펴본다.
 
 chap15: >-
-  Python classes and methods: define methods, static methods, the __str__ and __init__
-  methods, and operator overloading, using a Time class.
+  Time 클래스에 메서드와 정적 메서드를 정의한다. __str__과 __init__의 역할을 살펴보고 연산자 오버로딩을 익힌다.
 
 chap16: >-
-  Object-oriented programming in Python with points, lines, and rectangles: equivalence
-  and identity, shallow and deep copy, and polymorphism.
+  점, 선분, 직사각형을 객체로 나타낸다. 객체의 동등성과 동일성, 얕은 복사와 깊은 복사의 차이, 다형성을 알아본다.
 
 chap17: >-
-  Inheritance in Python: classes for playing cards, decks, and poker hands, with parent
-  and child classes and specialization.
+  카드 한 장과 카드 덱, 포커 패를 클래스로 표현하며 상속을 익힌다. 부모 클래스와 자식 클래스의 관계를 살펴보고 특수화를 적용한다.
 
 chap18: >-
-  Python extras: sets, Counter, defaultdict, conditional expressions, list
-  comprehensions, any and all, named tuples, and keyword arguments.
+  집합, Counter, defaultdict, 조건 표현식, 리스트 컴프리헨션을 살펴본다. any와 all, 이름 있는 튜플, 키워드 인수도 활용해 본다.
 
 chap19: >-
-  What to learn after Think Python: books on data science and modeling, AI assistants,
-  development environments, Python user groups, and other languages.
+  『Think Python』을 마친 뒤 무엇을 배울지 살펴본다. 데이터 과학과 모델링에 관한 책, AI 도우미, 개발 환경, Python 사용자 모임과 다른 프로그래밍 언어를 소개한다.

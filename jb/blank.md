@@ -1,91 +1,90 @@
 ---
 myst:
   html_meta:
-    description: "Blank versions of the Think Python notebooks, with most of the code removed, for follow-along exercises where learners fill in the blanks."
-og:description: "Blank versions of the Think Python notebooks, with most of the code removed, for follow-along exercises where learners fill in the blanks."
+    description: "『Think Python』의 장별 빈 노트북으로 실습해 보자. 본문을 읽고 강사를 따라 빈칸에 코드를 직접 작성할 수 있다."
+og:description: "『Think Python』의 장별 빈 노트북으로 실습해 보자. 본문을 읽고 강사를 따라 빈칸에 코드를 직접 작성할 수 있다."
 ---
 
-# Blank Notebooks
+# 빈 노트북
 
-For each chapter, I've created a "blank" notebook with the original text, but most of the code removed.
-These notebooks are useful for doing follow-along exercises where learners fill in the blanks.
+각 장의 본문을 그대로 두고 코드만 대부분 비워 둔 노트북을 만들었다. 학생들이 강사를 따라 빈칸에 직접 코드를 채우는 실습에 활용할 수 있다.
 
-**Chapter 1: Programming as a way of thinking**
+**1장 사고방식으로서의 프로그래밍**
 
-* [Click here to run Chapter 1 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap01.ipynb)
-
-
-**Chapter 2: Variables and Statements**
-
-* [Click here to run Chapter 2 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap02.ipynb)
+* [Colab에서 1장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap01.ipynb)
 
 
-**Chapter 3: Functions**
+**2장 변수와 문장**
 
-* [Click here to run Chapter 3 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap03.ipynb)
-
-
-**Chapter 4: Functions and Interfaces**
-
-* [Click here to run Chapter 4 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap04.ipynb)
+* [Colab에서 2장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap02.ipynb)
 
 
-**Chapter 5: Conditionals and Recursion**
+**3장 함수**
 
-* [Click here to run Chapter 5 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap05.ipynb)
+* [Colab에서 3장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap03.ipynb)
 
-**Chapter 6: Return Values**
 
-* [Click here to run Chapter 6 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap06.ipynb)
+**4장 함수와 인터페이스**
 
-**Chapter 7: Iteration and Search**
+* [Colab에서 4장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap04.ipynb)
 
-* [Click here to run Chapter 7 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap07.ipynb)
 
-**Chapter 8: Strings and Regular Expressions**
+**5장 조건문과 재귀**
 
-* [Click here to run Chapter 8 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap08.ipynb)
+* [Colab에서 5장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap05.ipynb)
 
-**Chapter 9: Lists**
+**6장 반환값**
 
-* [Click here to run Chapter 9 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap09.ipynb)
+* [Colab에서 6장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap06.ipynb)
 
-**Chapter 10: Dictionaries**
+**7장 반복과 탐색**
 
-* [Click here to run Chapter 10 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap10.ipynb)
+* [Colab에서 7장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap07.ipynb)
 
-**Chapter 11: Tuples**
+**8장 문자열과 정규 표현식**
 
-* [Click here to run Chapter 11 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap11.ipynb)
+* [Colab에서 8장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap08.ipynb)
 
-**Chapter 12: Text Analysis and Generation**
+**9장 리스트**
 
-* [Click here to run Chapter 12 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap12.ipynb)
+* [Colab에서 9장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap09.ipynb)
 
-**Chapter 13: Files and Databases**
+**10장 딕셔너리**
 
-* [Click here to run Chapter 13 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap13.ipynb)
+* [Colab에서 10장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap10.ipynb)
 
-**Chapter 14: Classes and Functions**
+**11장 튜플**
 
-* [Click here to run Chapter 14 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap14.ipynb)
+* [Colab에서 11장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap11.ipynb)
 
-**Chapter 15: Classes and Methods**
+**12장 텍스트 분석과 생성**
 
-* [Click here to run Chapter 15 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap15.ipynb)
+* [Colab에서 12장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap12.ipynb)
 
-**Chapter 16: Classes and Objects**
+**13장 파일과 데이터베이스**
 
-* [Click here to run Chapter 16 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap16.ipynb)
+* [Colab에서 13장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap13.ipynb)
 
-**Chapter 17: Inheritance**
+**14장 클래스와 함수**
 
-* [Click here to run Chapter 17 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap17.ipynb)
+* [Colab에서 14장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap14.ipynb)
 
-**Chapter 18: Python Extras**
+**15장 클래스와 메서드**
 
-* [Click here to run Chapter 18 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap18.ipynb)
+* [Colab에서 15장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap15.ipynb)
 
-**Chapter 19: Final Thoughts**
+**16장 클래스와 객체**
 
-* [Click here to run Chapter 19 on Colab](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap19.ipynb)
+* [Colab에서 16장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap16.ipynb)
+
+**17장 상속**
+
+* [Colab에서 17장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap17.ipynb)
+
+**18장 Python의 추가 기능**
+
+* [Colab에서 18장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap18.ipynb)
+
+**19장 맺음말**
+
+* [Colab에서 19장 영문 빈 노트북 실행하기](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/blank/chap19.ipynb)
